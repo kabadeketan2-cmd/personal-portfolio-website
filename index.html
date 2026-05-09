@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Portfolio — AI-Driven Software Development</title>
+  <meta name="description" content="A retro-futuristic portfolio crafted with AI-driven development practices. Built as part of an AI-Driven Software Development internship." />
+  <meta name="theme-color" content="#050a0e" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ======== CUSTOM CURSOR ======== -->
+  <div id="cursor"></div>
+
+  <!-- ======== LOADER ======== -->
+  <div id="loader" class="loader">
+    <div class="loader-terminal">
+      <div class="loader-line" id="loader-line-1"></div>
+      <div class="loader-line" id="loader-line-2"></div>
+      <div class="loader-line" id="loader-line-3"></div>
+      <div class="loader-progress">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======== NAVIGATION ======== -->
+  <nav id="navbar" class="navbar" aria-label="Main navigation">
+    <div class="nav-inner">
+
+      <!-- Logo & Name -->
+      <a href="#hero" class="nav-brand">
+        <span class="nav-logo">KK<span class="nav-logo-dot">.</span></span>
+        <span class="nav-name">KETAN KABADE</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger (mobile) -->
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true">
+    <ul class="mobile-nav-links">
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ======== HERO SECTION ======== -->
+  <section id="hero" class="hero">
+
+    <!-- Corner decorations -->
+    <div class="hero-corner hero-corner--tl" aria-hidden="true"></div>
+    <div class="hero-corner hero-corner--br" aria-hidden="true"></div>
+
+    <!-- AI Badge -->
+    <span class="ai-badge fade-up" style="animation-delay:.1s" aria-label="Built with AI-Driven Development">
+      ⚡ BUILT WITH AI-DRIVEN DEVELOPMENT
+    </span>
+
+    <!-- Top label -->
+    <p class="hero-label fade-up" style="animation-delay:.3s">&gt; INITIALIZING PORTFOLIO...</p>
+
+    <!-- Glitch name -->
+    <div class="fade-up" style="animation-delay:.5s">
+      <h1 class="hero-name glitch" data-text="KETAN KABADE">
+        KETAN KABADE
+      </h1>
+    </div>
+
+    <!-- Role line -->
+    <p class="hero-role fade-up" style="animation-delay:.7s">
+      CSE UNDERGRAD / PR LEAD / GRAPHIC DESIGNER<span class="cursor" aria-hidden="true">_</span>
+    </p>
+
+    <!-- Description -->
+    <p class="hero-desc fade-up" style="animation-delay:.9s">
+      Leveraging AI-driven development to build smarter, faster, and more creative digital experiences. CSE Undergrad · PR Lead · Graphic Designer · Maharashtra, India.
+    </p>
+
+    <!-- CTA buttons -->
+    <div class="hero-buttons fade-up" style="animation-delay:1.1s">
+      <a href="#projects" class="btn btn--cyan">VIEW PROJECTS</a>
+      <a href="#contact" class="btn btn--amber">CONTACT ME</a>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint fade-up" style="animation-delay:1.3s" aria-hidden="true">
+      <span class="scroll-hint-text">SCROLL</span>
+      <span class="scroll-hint-line"></span>
+    </div>
+
+  </section>
+
+  <!-- ======== ABOUT ME SECTION ======== -->
+  <section id="about" class="section container">
+    <!-- Section Header -->
+    <div class="section-header fade-up">
+      <span class="section-label">// 01</span>
+      <h2 class="section-title">ABOUT ME</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <!-- Layout Grid -->
+    <div class="about-grid">
+      
+      <!-- Left Column: Terminal Card -->
+      <div class="terminal-card fade-up" style="animation-delay:.2s">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--amber"></span>
+            <span class="dot dot--green"></span>
+          </div>
+          <span class="terminal-title">ketan.json</span>
+        </div>
+        <div class="terminal-body">
+          <pre><code><span class="punct">{</span>
+  <span class="key">"name"</span><span class="punct">:</span> <span class="string">"Ketan Kabade"</span><span class="punct">,</span>
+  <span class="key">"role"</span><span class="punct">:</span> <span class="string">"CS Undergrad"</span><span class="punct">,</span>
+  <span class="key">"location"</span><span class="punct">:</span> <span class="string">"Ichalkaranji, MH"</span><span class="punct">,</span>
+  <span class="key">"college"</span><span class="punct">:</span> <span class="string">"I²IT Pune"</span><span class="punct">,</span>
+  <span class="key">"year"</span><span class="punct">:</span> <span class="string">"2024 - 2028"</span><span class="punct">,</span>
+  <span class="key">"status"</span><span class="punct">:</span> <span class="string">"Open to Opportunities"</span><span class="punct">,</span>
+  <span class="key">"passion"</span><span class="punct">:</span> <span class="punct">[</span><span class="string">"Code"</span><span class="punct">,</span> <span class="string">"Design"</span><span class="punct">,</span> <span class="string">"Leadership"</span><span class="punct">]</span>
+<span class="punct">}</span></code></pre>
+        </div>
+      </div>
+
+      <!-- Right Column: Bio + Stats -->
+      <div class="about-content fade-up" style="animation-delay:.4s">
+        <p class="about-bio">
+          Hey, I'm Ketan — a Computer Science student at I²IT Pune who loves blending creativity with code. Currently serving as <span class="highlight">PR Lead</span> at StellarRoot Organisation and <span class="highlight">Graphics Designer</span> at AWS Cloud Club I2IT. I thrive on building things that look great and work even better.
+        </p>
+        <p class="about-bio">
+          With hands-on experience in graphic design, team leadership, and public relations, I bring a unique mix of technical and <span class="highlight">creative skills</span> to every project I take on.
+        </p>
+
+        <!-- Stats Row -->
+        <div class="stats-row">
+          <div class="stat-item">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">EXPERIENCES</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">266+</span>
+            <span class="stat-label">CONNECTIONS</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">1YR+</span>
+            <span class="stat-label">PR LEADERSHIP</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======== SKILLS SECTION ======== -->
+  <section id="skills" class="section container">
+    <!-- Section Header -->
+    <div class="section-header fade-up">
+      <span class="section-label">// 02</span>
+      <h2 class="section-title">SKILLS</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <!-- Skills Grid -->
+    <div class="skills-grid">
+      <!-- Skill 1 -->
+      <div class="skill-card skill-card--cyan fade-up" style="animation-delay:.1s">
+        <h3 class="skill-name">C++</h3>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-percent="75"></div>
+        </div>
+        <div class="skill-meta">
+          <span class="skill-category">Programming Language</span>
+          <span class="skill-percent">75%</span>
+        </div>
+      </div>
+
+      <!-- Skill 2 -->
+      <div class="skill-card skill-card--amber fade-up" style="animation-delay:.2s">
+        <h3 class="skill-name">Java</h3>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-percent="70"></div>
+        </div>
+        <div class="skill-meta">
+          <span class="skill-category">Programming Language</span>
+          <span class="skill-percent">70%</span>
+        </div>
+      </div>
+
+      <!-- Skill 3 -->
+      <div class="skill-card skill-card--cyan fade-up" style="animation-delay:.3s">
+        <h3 class="skill-name">Python</h3>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-percent="68"></div>
+        </div>
+        <div class="skill-meta">
+          <span class="skill-category">Programming Language</span>
+          <span class="skill-percent">68%</span>
+        </div>
+      </div>
+
+      <!-- Skill 4 -->
+      <div class="skill-card skill-card--amber fade-up" style="animation-delay:.4s">
+        <h3 class="skill-name">Graphic Design</h3>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-percent="85"></div>
+        </div>
+        <div class="skill-meta">
+          <span class="skill-category">Creative</span>
+          <span class="skill-percent">85%</span>
+        </div>
+      </div>
+
+      <!-- Skill 5 -->
+      <div class="skill-card skill-card--cyan fade-up" style="animation-delay:.5s">
+        <h3 class="skill-name">Graphic Arts</h3>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-percent="80"></div>
+        </div>
+        <div class="skill-meta">
+          <span class="skill-category">Creative</span>
+          <span class="skill-percent">80%</span>
+        </div>
+      </div>
+
+      <!-- Skill 6 -->
+      <div class="skill-card skill-card--amber fade-up" style="animation-delay:.6s">
+        <h3 class="skill-name">Team Leadership</h3>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-percent="90"></div>
+        </div>
+        <div class="skill-meta">
+          <span class="skill-category">Soft Skill</span>
+          <span class="skill-percent">90%</span>
+        </div>
+      </div>
+
+      <!-- Skill 7 -->
+      <div class="skill-card skill-card--cyan fade-up" style="animation-delay:.7s">
+        <h3 class="skill-name">Microsoft Office</h3>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-percent="82"></div>
+        </div>
+        <div class="skill-meta">
+          <span class="skill-category">Productivity</span>
+          <span class="skill-percent">82%</span>
+        </div>
+      </div>
+
+      <!-- Skill 8 -->
+      <div class="skill-card skill-card--amber fade-up" style="animation-delay:.8s">
+        <h3 class="skill-name">Data Analysis</h3>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill" data-percent="65"></div>
+        </div>
+        <div class="skill-meta">
+          <span class="skill-category">Analytics</span>
+          <span class="skill-percent">65%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== EXPERIENCE SECTION ======== -->
+  <section id="experience" class="section container">
+    <!-- Section Header -->
+    <div class="section-header fade-up">
+      <span class="section-label">// 03</span>
+      <h2 class="section-title">EXPERIENCE</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="timeline">
+      
+      <!-- Item 1 -->
+      <div class="timeline-item fade-left" style="animation-delay:.1s">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content timeline-content--cyan">
+          <div class="timeline-header">
+            <h3 class="timeline-role">GRAPHICS DESIGNER</h3>
+            <span class="badge badge--amber">PART-TIME</span>
+          </div>
+          <h4 class="timeline-company">AWS Cloud Club @ I2IT</h4>
+          <div class="timeline-meta">
+            <span class="timeline-duration">MAR 2026 — PRESENT</span>
+            <span class="timeline-location">Pune / Pimpri-Chinchwad Area</span>
+          </div>
+          <p class="timeline-desc">
+            Designing visual content, graphics, and documents for the AWS Cloud Club at International Institute of Information Technology.
+          </p>
+          <div class="timeline-tags">
+            <span class="tag tag--cyan">Graphic Design</span>
+            <span class="tag tag--cyan">Graphic Arts</span>
+            <span class="tag tag--cyan">Team Leadership</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="timeline-item fade-left" style="animation-delay:.3s">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content timeline-content--amber">
+          <div class="timeline-header">
+            <h3 class="timeline-role">PR LEAD</h3>
+            <span class="badge badge--cyan">INTERNSHIP</span>
+          </div>
+          <h4 class="timeline-company">StellarRoot Organisation</h4>
+          <div class="timeline-meta">
+            <span class="timeline-duration">FEB 2025 — PRESENT</span>
+            <span class="timeline-location">Pune, Maharashtra · Hybrid</span>
+          </div>
+          <p class="timeline-desc">
+            Leading public relations strategy, managing communications, and driving brand presence across channels for StellarRoot.
+          </p>
+          <div class="timeline-tags">
+            <span class="tag tag--amber">Data Analysis</span>
+            <span class="tag tag--amber">Entrepreneurship</span>
+            <span class="tag tag--amber">Creativity & Innovation</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="timeline-item fade-left" style="animation-delay:.5s">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content timeline-content--cyan">
+          <div class="timeline-header">
+            <h3 class="timeline-role">FRONT DESK RECEPTIONIST</h3>
+            <span class="badge badge--amber">PART-TIME</span>
+          </div>
+          <h4 class="timeline-company">NS Health and Fitness</h4>
+          <div class="timeline-meta">
+            <span class="timeline-duration">AUG 2024 — SEP 2024</span>
+            <span class="timeline-location">On-site</span>
+          </div>
+          <p class="timeline-desc">
+            Managed front desk operations, client coordination, and administrative duties.
+          </p>
+          <div class="timeline-tags">
+            <span class="tag tag--cyan">Receptionist Duties</span>
+            <span class="tag tag--cyan">Communication</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======== AI-DRIVEN APPROACH SECTION ======== -->
+  <section id="ai-approach" class="section container">
+    <!-- Section Header -->
+    <div class="section-header scroll-fade-up">
+      <span class="section-label" style="color: var(--green)">// AI</span>
+      <h2 class="section-title">AI-DRIVEN DEVELOPMENT</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <!-- Intro Text -->
+    <p class="ai-intro scroll-fade-up" style="animation-delay:.2s">
+      As part of my internship in AI-Driven Software Development, I use modern AI tools to accelerate development, enhance creativity, and build production-grade solutions efficiently.
+    </p>
+
+    <!-- 3 Cards Layout -->
+    <div class="ai-grid">
+      <!-- Card 1 -->
+      <div class="ai-card ai-card--cyan scroll-fade-up" style="animation-delay:.3s">
+        <div class="ai-card-icon" style="color: var(--cyan)">&lt;/&gt;</div>
+        <h3 class="ai-card-title">AI-ASSISTED CODING</h3>
+        <p class="ai-card-desc">
+          Using AI tools like Claude, GitHub Copilot and ChatGPT to write cleaner code faster, debug smarter, and learn cutting-edge practices on the fly.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="ai-card ai-card--amber scroll-fade-up" style="animation-delay:.5s">
+        <div class="ai-card-icon" style="color: var(--amber)">&gt; _</div>
+        <h3 class="ai-card-title">PROMPT ENGINEERING</h3>
+        <p class="ai-card-desc">
+          Crafting precise prompts to generate UI components, write documentation, plan architecture, and automate repetitive development tasks.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="ai-card ai-card--green scroll-fade-up" style="animation-delay:.7s">
+        <div class="ai-card-icon" style="color: var(--green)">◈</div>
+        <h3 class="ai-card-title">AI-POWERED DESIGN</h3>
+        <p class="ai-card-desc">
+          Combining graphic design skills with AI image and layout tools to produce professional visuals, presentations, and brand assets rapidly.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Banner -->
+  <div class="ai-banner scroll-fade-up" style="animation-delay:.9s">
+    <div class="container">
+      <p class="ai-banner-text">THIS PORTFOLIO ITSELF WAS BUILT USING AI-DRIVEN DEVELOPMENT PRACTICES</p>
+    </div>
+  </div>
+
+  <!-- ======== PROJECTS SECTION ======== -->
+  <section id="projects" class="section container">
+    <!-- Section Header -->
+    <div class="section-header scroll-fade-up">
+      <span class="section-label" style="color: var(--green)">// 05</span>
+      <h2 class="section-title">PROJECTS</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="proj-grid">
+      
+      <!-- Project Card 1 -->
+      <div class="proj-card scroll-fade-up" style="animation-delay:.1s">
+        <div class="proj-top-bar proj-bar--cyan"></div>
+        <div class="proj-number">PROJECT_01</div>
+        <div class="proj-content">
+          <h3 class="proj-title">PORTFOLIO WEBSITE</h3>
+          <p class="proj-desc">A retro-futuristic personal portfolio built using AI-driven development practices and prompt engineering. Features glitch animations, CRT effects, and terminal-style UI.</p>
+          
+          <div class="proj-tags">
+            <span class="proj-tag">HTML</span>
+            <span class="proj-tag">CSS</span>
+            <span class="proj-tag">JavaScript</span>
+            <span class="proj-tag">AI-Driven Dev</span>
+            <span class="proj-tag">Prompt Engineering</span>
+          </div>
+          
+          <div class="proj-actions">
+            <a href="#" class="proj-btn proj-btn--cyan">[&lt; CODE &gt;]</a>
+            <a href="#" class="proj-btn proj-btn--amber">[LIVE &#x2197;]</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Card 2 -->
+      <div class="proj-card scroll-fade-up" style="animation-delay:.2s">
+        <div class="proj-top-bar proj-bar--amber"></div>
+        <div class="proj-number">PROJECT_02</div>
+        <div class="proj-content">
+          <h3 class="proj-title">GRAPHIC DESIGN PORTFOLIO</h3>
+          <p class="proj-desc">A collection of graphic design work created during my role as Graphics Designer at AWS Cloud Club I2IT. Includes posters, banners, and event materials.</p>
+          
+          <div class="proj-tags">
+            <span class="proj-tag">Graphic Design</span>
+            <span class="proj-tag">Adobe Tools</span>
+            <span class="proj-tag">Canva</span>
+            <span class="proj-tag">Visual Design</span>
+          </div>
+          
+          <div class="proj-actions">
+            <a href="#" class="proj-btn proj-btn--cyan">[&lt; CODE &gt;]</a>
+            <a href="#" class="proj-btn proj-btn--amber">[LIVE &#x2197;]</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Card 3 -->
+      <div class="proj-card scroll-fade-up" style="animation-delay:.3s">
+        <div class="proj-top-bar proj-bar--green"></div>
+        <div class="proj-number">PROJECT_03</div>
+        <div class="proj-content">
+          <h3 class="proj-title">PR CAMPAIGN STRATEGY</h3>
+          <p class="proj-desc">Led and executed public relations campaigns at StellarRoot Organisation as PR Lead. Managed brand communications and social media presence.</p>
+          
+          <div class="proj-tags">
+            <span class="proj-tag">Public Relations</span>
+            <span class="proj-tag">Data Analysis</span>
+            <span class="proj-tag">Entrepreneurship</span>
+            <span class="proj-tag">Leadership</span>
+          </div>
+          
+          <div class="proj-actions">
+            <a href="#" class="proj-btn proj-btn--cyan">[&lt; CODE &gt;]</a>
+            <a href="#" class="proj-btn proj-btn--amber">[LIVE &#x2197;]</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- More Projects Label -->
+    <div class="proj-more scroll-fade-up" style="animation-delay:.4s">
+      MORE PROJECTS COMING SOON<span class="blink-cursor">_</span>
+    </div>
+  </section>
+
+  <!-- ======== EDUCATION SECTION ======== -->
+  <section id="education" class="section container">
+    <!-- Section Header -->
+    <div class="section-header scroll-fade-up">
+      <span class="section-label">// 04</span>
+      <h2 class="section-title">EDUCATION</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="edu-grid">
+      <!-- Card 1 -->
+      <div class="edu-card edu-card--cyan scroll-fade-up" style="animation-delay:.2s">
+        <div class="edu-bg-pattern"></div>
+        <div class="edu-icon-placeholder edu-icon--cyan">
+          <div class="edu-shape-1"></div>
+          <div class="edu-shape-2"></div>
+        </div>
+        <div class="edu-content">
+          <span class="edu-short-name edu-text-cyan">I²IT PUNE</span>
+          <h3 class="edu-institution">International Institute of Information Technology Pune</h3>
+          <p class="edu-degree">Bachelor's Degree — Computer Science</p>
+          <p class="edu-duration">SEP 2024 — SEP 2028</p>
+          
+          <div class="edu-status">
+            <span class="pulse-dot"></span>
+            <span>CURRENTLY ENROLLED</span>
+          </div>
+
+          <div class="edu-activities">
+            <strong>Activities:</strong> AWS Cloud Club, Leadership Programs
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="edu-card edu-card--amber scroll-fade-up" style="animation-delay:.4s">
+        <div class="edu-bg-pattern"></div>
+        <div class="edu-icon-placeholder edu-icon--amber">
+          <div class="edu-shape-1"></div>
+          <div class="edu-shape-2"></div>
+        </div>
+        <div class="edu-content">
+          <span class="edu-short-name edu-text-amber">SPPU</span>
+          <h3 class="edu-institution">Savitribai Phule Pune University</h3>
+          <p class="edu-degree">Bachelor of Engineering — Computer Engineering</p>
+          <p class="edu-duration">SEP 2024 — SEP 2028</p>
+          
+          <div class="edu-grade">
+            <span class="star-icon">★</span>
+            <span>GRADE: A+</span>
+          </div>
+
+          <div class="edu-activities">
+            <strong>Activities:</strong> Entrepreneurship Challenge Competition (ECC)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CONTACT SECTION ======== -->
+  <section id="contact" class="section container">
+    <!-- Section Header -->
+    <div class="section-header scroll-fade-up">
+      <span class="section-label">// 05</span>
+      <h2 class="section-title">GET IN TOUCH</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="contact-grid">
+      
+      <!-- Left Column: Info Cards -->
+      <div class="contact-info">
+        <!-- Card 1 -->
+        <a href="https://linkedin.com/in/ketankabade02" target="_blank" rel="noopener noreferrer" class="contact-card contact-card--cyan scroll-fade-up" style="animation-delay:.1s">
+          <div class="contact-icon">[in]</div>
+          <div class="contact-details">
+            <span class="contact-label">LINKEDIN</span>
+            <span class="contact-value">linkedin.com/in/ketankabade02</span>
+          </div>
+        </a>
+
+        <!-- Card 2 -->
+        <div class="contact-card contact-card--amber scroll-fade-up" style="animation-delay:.3s">
+          <div class="contact-icon">📍</div>
+          <div class="contact-details">
+            <span class="contact-label">LOCATION</span>
+            <span class="contact-value">Ichalkaranji, Maharashtra, India</span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="contact-card contact-card--green scroll-fade-up" style="animation-delay:.5s">
+          <div class="contact-icon">🎓</div>
+          <div class="contact-details">
+            <span class="contact-label">INSTITUTION</span>
+            <span class="contact-value">I²IT Pune, India</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Terminal Message Box -->
+      <div class="terminal-card scroll-fade-up" style="animation-delay:.4s">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--amber"></span>
+            <span class="dot dot--green"></span>
+          </div>
+          <span class="terminal-title">message_ketan.sh</span>
+        </div>
+        <div class="terminal-body contact-terminal">
+          <p class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">whoami</span></p>
+          <p class="term-line term-output">&gt; ketan kabade — open to work</p>
+          <p class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">send --message</span></p>
+          
+          <form class="term-form" onsubmit="event.preventDefault();">
+            <textarea class="term-input" placeholder="Type your message here..." rows="4"></textarea>
+            <button type="submit" class="term-submit">[SEND_MESSAGE]</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="container scroll-fade-up" style="animation-delay:.2s">
+      <div class="footer-tech">
+        <span class="footer-label">TOOLS USED IN THIS PROJECT:</span>
+        <div class="footer-tags">
+          <span class="footer-tag">[CLAUDE AI]</span>
+          <span class="footer-tag">[GOOGLE ANTIGRAVITY]</span>
+          <span class="footer-tag">[HTML/CSS/JS]</span>
+          <span class="footer-tag">[PROMPT ENGINEERING]</span>
+        </div>
+      </div>
+      
+      <div class="footer-divider"></div>
+      
+      <p class="footer-copy">
+        © 2026 KETAN KABADE — BUILT WITH CODE &amp; CREATIVITY
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="nav.js"></script>
+</body>
+</html>
